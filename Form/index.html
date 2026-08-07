@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSS Template</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <h2>Form รับสมัคร นักศึกษาใหม่</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+
+    </ul>
+  </nav>
+  
+  <article>
+    <form>
+      <!-- ข้อมูลส่วนตัวพื้นฐาน -->
+      <h3>ข้อมูลส่วนตัวพื้นฐาน</h3>
+      <label> ชื่อ </label><br>
+      <input type="text" name="fname" id="fname" required><br>
+      <label> นามสกุล </label><br>
+      <input type="text" name="lname" id="lname" required><br>
+
+      <label> วัน/เดือน/ปี เกิด</label><br>
+      <input type="date" required><br>
+
+      <label> เลขบัตรประชาชน </label><br>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{11}" required><br>
+
+      <label> เพศ </label><br>
+      <input type="radio" name="sex" value="male" required>
+      <label> ชาย </label><br>
+      <input type="radio" name="sex" value="female" required>
+      <label> หญิง </label><br>
+      <input type="radio" name="sex" value="other" required>
+      <label> อื่นๆ </label><br>
+
+      <label> น้ำหนัก(กก.) </label><br>
+      <input type="number" min="30" max="300" required><br>
+      <label> ส่วนสูง(ซม.) </label><br>
+      <input type="number" min="80" max="250" required><br>
+
+      <!-- ข้อมูลการติดต่อ -->
+      <h3>ข้อมูลการติดต่อ</h3>
+      <label> ที่อยู่ปัจจุบัน </label><br>
+      <input type="text" required><br>
+
+      <label> Email </label><br>
+      <input type="email" required><br>
+
+      <label> หมายเลขโทรศัพท์ </label><br>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required><br>
+
+      <!-- ข้อมูลครอบครัวและผู้ปกครอง -->
+      <h3> ข้อมูลครอบครัวและผู้ปกครอง </h3>
+      <label> ชื่อ-นามสกุล ผู้ปกครอง </label><br>
+      <input type="text" name="f&lname" id="f&lname" required><br>
+      <label> หมายเลขโทรศัพท์ผู้ปกครอง </label><br>
+      <input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required><br>
+
+      <!-- ข้อมูลการศึกษาเดิม -->
+      <h3> ข้อมูลการศึกษาเดิม </h3>
+      <label> ชื่อสถานศึกษาเดิม </label><br>
+      <input type="text" required><br>
+      <label> เกรดเฉลี่ยสะสม </label><br>
+      <input type="number" min="2" max="4" step="0.01" required><br>
+
+      <label> สาขาวิชา </label><br>
+      <input type="radio" name="major" value="IT" required>
+      <label> IT </label><br>
+      <input type="radio" name="major" value="ITI" required>
+      <label> ITI </label><br>
+      <input type="radio" name="major" value="ITT" required>
+      <label> ITT </label><br>
+      <input type="radio" name="major" value="INE" required>
+      <label> INE </label><br>
+      <input type="radio" name="major" value="INET" required>
+      <label> INET </label><br>
+
+      <!-- เอกสารหลักฐานที่ต้องใช้แนบ -->
+      <h3>เอกสารหลักฐานที่ต้องใช้แนบ</h3>
+      <label> รูปถ่ายชุดนักเรียน </label>
+      <input type="file" required><br>
+
+      <label>สำเนาบัตรประชาชน</label>
+      <input type="file" required><br>
+
+      <label>สำเนาทะเบียนบ้าน</label>
+      <input type="file" required><br>
+      
+      <input type="submit" value="ส่งข้อมูล">
+      <input type="reset" value="รีเซตข้อมูล">
+    </form>
+  </article>
+</section>
+
+<footer>
+  <p>Footer</p>
+</footer>
+
+</body>
+</html>
+
